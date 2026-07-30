@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Twitter Sentiment AI</title>
+    <!-- This link makes it look professional -->
+    <link rel="stylesheet" href="{{url_for('static', filename='/style.css')}}">
+</head>
+<body>
+
+    <div class="header">
+        <h1>
+            Twitter Sentiment Analysis Dashboard
+        </h1>
+        <div class="sub ">
+            <p>By: Odeku Precious Israel</p>
+            <p>Matric: 22/47cs/2049</p>
+        </div>
+    </div>
+
+    <div class="main-card">
+        <h1>🐦 Twitter Sentiment AI</h1>
+        <p>Type a tweet below to analyze its mood.</p>
+        
+        <form method="POST" action="/">
+            <textarea name="tweet_text" class="text" placeholder="Input Your Comment">{{ tweet }}</textarea>
+            <button type="submit" class="btn">Analyze Sentiment</button>
+        </form>
+
+<hr class="my5">
+
+<div class="card-new">
+
+    <h4>Upload CSV for Batch Analysis</h4>
+
+    <form method="POST" enctype="multipart/form-data">
+        <div class="mb3">
+            <input type="file" name="file" class="form-control" accept=".csv">
+        </div>
+        <button type="submit" class="btn-second">Upload & Analyze CSV</button>
+    </form>
+
+    {% if summary %}
+
+    <div class="mt-4">
+        <h5>Dataset Summary:</h5>
+        <p>✅ Positive: {{ summary.Positive }}</p>
+        <p>⬜ Neutral: {{ summary.Neutral }}</p>
+        <p>❌ Negative: {{ summary.Negative }}</p>
+        <p><strong>Total Tweets: {{ summary.Total }}</strong></p>
+    </div>
+    {% endif %}
+</div>
+        
+
+        {% if prediction %}
+            <div class="result-box bg-light border mt-4">
+                Analysis: <span class="text-primary">{{ prediction }}</span>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

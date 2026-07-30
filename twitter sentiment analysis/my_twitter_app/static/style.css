@@ -1,0 +1,135 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body { background-color: #ffffff; }
+
+.header {
+    display: flex;
+    background-color: rgb(64, 151, 204);
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+
+
+}
+
+.header h1{
+    padding-left: 40px;
+    font-size: 20px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header p{
+    padding-right: 40px;
+    font-size: 20px;
+    color: white;
+    margin: 10px;
+    /* justify-content: space-between; */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.main-card { 
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-around;
+    max-width: 600px; 
+    margin: 50px auto; 
+    padding: 30px; 
+    background: white; 
+    border-radius: 15px; 
+    box-shadow: 4px 4px 15px rgba(76, 30, 30, 0.1); }
+
+.main-card h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+.main-card p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.main-card form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.text{
+    width: 50%;
+    padding: 20px;
+    border-radius: 6px;
+    border: 2px solid black
+}
+
+.btn{
+    width: 30%;
+    background-color: rgb(64, 151, 204);
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+    border: 2px solid black;
+    padding: 10px;
+    
+}
+
+.btn:hover{
+    background-color: black;
+}
+
+.card-new{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-new h4{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding-bottom: 20px;
+
+}
+
+.btn-second{
+    width: 30%;
+    background-color: rgb(64, 151, 204);
+    color: rgb(255, 255, 255);
+    border-radius: 6px;
+    border: 2px solid black;
+    padding: 10px;
+    
+}
+
+.btn-second:hover{
+    background-color: black;
+}
+
+
+.result-box { 
+    border: 2px solid rgb(64, 151, 204);
+    font-size: 15px;
+    font-weight: bold; 
+    margin-top: 20px; 
+    padding: 15px; 
+    border-radius: 10px;
+ }
+
+.mt-4{
+    border: 2px solid rgb(64, 151, 204);
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold; 
+    margin-top: 20px; 
+    padding: 15px; 
+    border-radius: 10px;
+}
+
+.mt-4 p{
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
